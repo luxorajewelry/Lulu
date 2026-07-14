@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Luxora Jewelry Store - elegant and timeless jewelry.">
+<title>Promo | Luxora Jewelry Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html"><span class="logo-mark">L</span><div><b>LUXORA</b><small>JEWELRY</small></div></a>
+<button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+<nav id="nav"><ul><li><a class="" href="index.html">Beranda</a></li><li><a class="" href="produk.html">Produk</a></li><li><a class="" href="koleksi.html">Koleksi</a></li><li><a class="active" href="promo.html">Promo</a></li><li><a class="" href="tentang.html">Tentang Kami</a></li><li><a class="" href="kontak.html">Kontak</a></li></ul></nav>
+</header>
+<main>
+<section class="page-hero"><p class="eyebrow">SPECIAL FOR YOU</p><h1>Luxora Promo</h1><p>More sparkle, more reasons to fall in love.</p></section>
+<section class="section"><div class="promo-box"><span>LIMITED OFFER</span><h2>Get 20% Off</h2><p>Untuk pembelian minimal Rp500.000. Gunakan kode promo di bawah ini.</p><button class="coupon" onclick="copyPromo()">LUXORA20</button><small id="copyText">Klik kode untuk copy</small></div></section>
+</main>
+<footer><div class="footer-logo">LUXORA</div><p>Jewelry for your beautiful moments.</p><p>©️ 2026 Luxora Jewelry Store</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Luxora Jewelry Store - elegant gold and silver jewelry.">
+<title>Produk | Luxora Jewelry Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html"><span class="logo-mark">L</span><div><b>LUXORA</b><small>JEWELRY</small></div></a>
+<button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+<nav id="nav"><ul><li><a class="" href="index.html">Beranda</a></li><li><a class="active" href="produk.html">Produk</a></li><li><a class="" href="koleksi.html">Koleksi</a></li><li><a class="" href="promo.html">Promo</a></li><li><a class="" href="tentang.html">Tentang Kami</a></li><li><a class="" href="kontak.html">Kontak</a></li></ul></nav>
+</header>
+<main>
+<section class="page-hero"><p class="eyebrow">GOLD & SILVER COLLECTION</p><h1>Our Products</h1><p>12 pilihan jewelry Gold dan Silver yang elegan dan timeless.</p></section>
+<section class="section">
+<div class="filter-buttons">
+<button class="filter active-filter" data-filter="All">All</button>
+<button class="filter" data-filter="Gold">Gold</button>
+<button class="filter" data-filter="Silver">Silver</button>
+</div>
+<div class="grid product-grid"><article class="card">
+<div class="product-img placeholder">GOLD</div>
+<div class="card-body"><span class="product-type">Gold Collection</span><h3>Golden Aura Bracelet</h3><p>Elegant gold jewelry by Luxora.</p><strong>Rp185.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">GOLD</div>
+<div class="card-body"><span class="product-type">Gold Collection</span><h3>Celeste Gold Necklace</h3><p>Elegant gold jewelry by Luxora.</p><strong>Rp375.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">GOLD</div>
+<div class="card-body"><span class="product-type">Gold Collection</span><h3>Aurora Gold Ring</h3><p>Elegant gold jewelry by Luxora.</p><strong>Rp295.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">GOLD</div>
+<div class="card-body"><span class="product-type">Gold Collection</span><h3>Luna Gold Earrings</h3><p>Elegant gold jewelry by Luxora.</p><strong>Rp225.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">GOLD</div>
+<div class="card-body"><span class="product-type">Gold Collection</span><h3>Golden Heart Charm</h3><p>Elegant gold jewelry by Luxora.</p><strong>Rp165.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">GOLD</div>
+<div class="card-body"><span class="product-type">Gold Collection</span><h3>Eternal Gold Bracelet</h3><p>Elegant gold jewelry by Luxora.</p><strong>Rp245.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">SILVER</div>
+<div class="card-body"><span class="product-type">Silver Collection</span><h3>Silver Moon Bracelet</h3><p>Elegant silver jewelry by Luxora.</p><strong>Rp175.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">SILVER</div>
+<div class="card-body"><span class="product-type">Silver Collection</span><h3>Crystal Silver Necklace</h3><p>Elegant silver jewelry by Luxora.</p><strong>Rp325.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">SILVER</div>
+<div class="card-body"><span class="product-type">Silver Collection</span><h3>Starlight Silver Ring</h3><p>Elegant silver jewelry by Luxora.</p><strong>Rp265.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">SILVER</div>
+<div class="card-body"><span class="product-type">Silver Collection</span><h3>Silver Bloom Earrings</h3><p>Elegant silver jewelry by Luxora.</p><strong>Rp195.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">SILVER</div>
+<div class="card-body"><span class="product-type">Silver Collection</span><h3>Silver Love Charm</h3><p>Elegant silver jewelry by Luxora.</p><strong>Rp145.000</strong></div>
+</article>
+<article class="card">
+<div class="product-img placeholder">SILVER</div>
+<div class="card-body"><span class="product-type">Silver Collection</span><h3>Midnight Silver Bracelet</h3><p>Elegant silver jewelry by Luxora.</p><strong>Rp215.000</strong></div>
+</article></div>
+</section>
+</main>
+<footer><div class="footer-logo">LUXORA</div><p>Jewelry for your beautiful moments.</p><p>©️ 2026 Luxora Jewelry Store</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
